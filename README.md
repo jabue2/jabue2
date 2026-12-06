@@ -1,6 +1,6 @@
 ## Hey, I'm Jan 👋
 
-M.Sc. Computer Science student at the University of Basel (expected May 2027) and Student Research Assistant in the Privacy-Enhancing Technologies (PET) group.
+M.Sc. Computer Science student at the University of Basel and Student Research Assistant in the Privacy-Enhancing Technologies (PET) group.
 
 I like building systems that are fast, practical, and keep user data local.
 
